@@ -1,0 +1,13 @@
+{
+  "name": "edulink-icon-tools",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Helper tools for exporting app icon",
+  "scripts": {
+    "export": "node export_icon.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.33.2"
+  }
+}
